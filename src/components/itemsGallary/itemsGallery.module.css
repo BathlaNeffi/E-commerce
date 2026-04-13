@@ -1,0 +1,62 @@
+.loaderOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* 👈 overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: -1;
+}
+
+.itemsContainer{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.itemsWrapper{
+    width: 780px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.filterBox{
+    position:fixed;
+    top: 175px;
+    left:0px;
+    height: 300px;
+    width: 15vw;
+    background-color: #e3e3fa;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.filterBox form{
+    display: flex;
+    flex-direction: column;
+}
+
+form input[type=checkbox]{
+    margin: 5px 10px;
+}
+
+
+.filterBox h2{
+    color: #224957;
+    font-size: 1.2rem;
+    text-align: center;
+}
+.priceRangeValue{
+    text-align: center;
+    color: #172f38;
+    font-size: 1rem;
+}
